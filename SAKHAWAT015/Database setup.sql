@@ -1,0 +1,5 @@
+CREATE DATABASE DreamHome;
+
+USE DreamHome;
+
+SELECT DATABASE();
